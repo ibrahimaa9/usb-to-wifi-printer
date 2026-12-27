@@ -29,7 +29,8 @@ Free. Windows 10 or 11, 64‑bit. English and Arabic.
 
 - The computer must be on, and on the same network as your phone.
 - The printer does not appear? Turn off any VPN on the phone, leave guest Wi‑Fi, and look for a firewall warning in the control panel.
-- Documents go straight from your phone to your computer over your own network. The program sends nothing to the internet.
+- Documents go straight from your phone to your computer over your own network. They never go to the internet.
+- Updates: once a day the program asks GitHub whether a new version exists, and you install it with one button in the control panel. You can turn the daily check off in the settings.
 - Anyone on your network can print to the shared printer.
 
 Something not working? [Open an issue](https://github.com/ibrahimaa9/usb-to-wifi-printer/issues) with the printer model.
@@ -65,7 +66,8 @@ Something not working? [Open an issue](https://github.com/ibrahimaa9/usb-to-wifi
 
 - لازم الحاسبة تكون شغّالة وعلى نفس شبكة الهاتف.
 - الطابعة ما تظهر؟ طفّي الـVPN بالهاتف، واطلع من شبكة الضيوف، وشوف إذا أكو تنبيه جدار ناري بلوحة التحكم.
-- مستنداتك تروح من هاتفك لحاسبتك مباشرة على شبكتك. البرنامج ما يرسل أي شي للإنترنت.
+- مستنداتك تروح من هاتفك لحاسبتك مباشرة على شبكتك. ما تروح للإنترنت أبداً.
+- التحديثات: البرنامج يسأل GitHub مرة باليوم إذا أكو نسخة جديدة، وتنصّبها بزر واحد من لوحة التحكم. تكدر تطفّي الفحص اليومي من الإعدادات.
 - أي شخص على شبكتك يقدر يطبع على الطابعة.
 
 </div>
